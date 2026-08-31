@@ -1,0 +1,23 @@
+{
+  "short_name": "SHREE JEWELLERS",
+  "name": "SHREE JEWELLERS - JAMSHEDPUR (JHARKHAND)",
+  "icons": [
+    {
+      "src": "/assets/logo_badge.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/logo_badge.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#721B29",
+  "theme_color": "#721B29",
+  "display": "standalone",
+  "orientation": "portrait"
+}
